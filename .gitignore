@@ -9,6 +9,9 @@ Lib/
 Scripts/
 pyvenv.cfg
 
+# --- F1 Caches
+f1_Cache/
+
 # --- Python cache & compiled files ---
 __pycache__/
 *.py[cod]
