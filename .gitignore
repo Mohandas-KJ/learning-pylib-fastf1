@@ -1,54 +1,42 @@
-# =========================
-# Python cache & artifacts
-# =========================
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-
-# =========================
-# Virtual environments
-# =========================
-Lib/
-Scripts/
-share/
+# --- Ignore Python virtual environment ---
 venv/
 .env/
-.envrc/
+.venv/
+env/
+ENV/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
 
-# =========================
-# Jupyter Notebook
-# =========================
-.ipynb_checkpoints/
+# --- Python cache & compiled files ---
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
 
-# =========================
-# FastF1 cache (IMPORTANT)
-# =========================
-f1_Cache/
-fastf1_cache/
-cache/
+# --- Test cache ---
+pytest_cache/
+.tox/
+.nox/
 
-# =========================
-# OS specific
-# =========================
-.DS_Store
-Thumbs.db
-
-# =========================
-# IDE / Editor
-# =========================
+# --- IDE / Editor settings ---
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# =========================
-# Logs & temporary files
-# =========================
-*.log
-*.tmp
+# --- Jupyter Notebook checkpoints ---
+.ipynb_checkpoints/
 
-# =========================
-# Plots & exports (optional)
-# Uncomment if plots are auto-generated
-# =========================
-# visuals/plots/
+# --- Packaging ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Mypy / Pyright ---
+.mypy_cache/
+.pytype/
+.pyre/
