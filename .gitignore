@@ -7,6 +7,7 @@ ENV/
 Include/
 Lib/
 Scripts/
+share/
 pyvenv.cfg
 
 # --- F1 Caches
